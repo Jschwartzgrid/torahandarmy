@@ -56,6 +56,13 @@
   a { color: inherit; }
   .wrap { max-width: 1040px; margin: 0 auto; padding: 0 20px; }
 
+  .bar { background: var(--olive-deep); color: var(--paper); }
+  .bar .wrap { display: flex; align-items: center; justify-content: space-between; gap: 16px; padding-top: 14px; padding-bottom: 14px; }
+  .home { font-family: Oswald, sans-serif; font-weight: 700; text-transform: uppercase; letter-spacing: .06em; text-decoration: none; font-size: 18px; }
+  .home span { color: var(--gold); font-weight: 500; }
+  .links { display: flex; gap: 24px; }
+  .links a { white-space: nowrap; font-family: Oswald, sans-serif; font-weight: 500; text-transform: uppercase; letter-spacing: .1em; font-size: 14px; text-decoration: none; color: var(--gold); }
+  .links a:hover, .links a:focus-visible { color: #dbb65e; text-decoration: underline; text-underline-offset: 4px; }
   .hero { background: radial-gradient(ellipse at 30% 20%, #3c412d, var(--olive-deep) 70%); color: var(--paper); padding: 72px 0 80px; }
   .hero .wrap { display: grid; grid-template-columns: 300px 1fr; gap: 56px; align-items: center; }
   .cover { width: 100%; height: auto; border-radius: 3px; box-shadow: 0 24px 48px rgba(0,0,0,.45); }
@@ -112,6 +119,8 @@
   footer a { color: rgba(245,241,232,.8); }
 
   @media (max-width: 720px) {
+    .bar .home { display: none; }
+    .bar .wrap { justify-content: center; }
     .hero { padding: 48px 0 56px; }
     .hero .wrap { grid-template-columns: 1fr; gap: 32px; text-align: center; }
     .cover { max-width: 220px; margin: 0 auto; display: block; }
@@ -122,6 +131,16 @@
 </style>
 </head>
 <body>
+
+<nav class="bar">
+  <div class="wrap">
+    <a class="home" href="/">Torah <span>and the</span> Army</a>
+    <div class="links">
+      <a href="/media/">Articles &amp; Interviews</a>
+      <a href="#where-to-buy">Where to buy</a>
+    </div>
+  </div>
+</nav>
 
 <header class="hero">
   <div class="wrap">
